@@ -99,7 +99,7 @@ npm run tauri build
         ├── chess_engine.rs     # Stockfish UCI wrapper with hard timeout
         └── ai_client.rs        # OpenAI-compatible HTTP client
 
-🇻🇳 Tiếng Việt
+# 🇻🇳 Tiếng Việt
 ✨ Giới thiệu
 Clawd là ứng dụng thú cưng ảo pixel art dành cho Windows 10/11, được xây dựng bằng Tauri 2 (Rust + TypeScript). Clawd sống trực tiếp trên nền Desktop trong suốt mà không chắn chuột hay cướp focus khi bạn làm việc, biết tự nhảy theo nhạc đang phát trên máy, tự mở laptop code cùng bạn, chơi mini-game và tích hợp sẵn terminal kiểu Claude Code cùng bộ phân tích cờ vua Stockfish.
 
@@ -192,3 +192,6 @@ npm run tauri dev
 cd src-tauri && cargo test && cd ..
 npm run tauri build
 (Hoặc nhấn đúp trực tiếp run-dev.bat / build-windows.bat.)⌨️ Thao tác & Lệnh nhanhThao tácPhím / LệnhMở Menu tương tácNhấn chuột phải vào ClawdMở Clawd Code TerminalNhấn đúp chuột trái vào ClawdKéo / Ném / Vuốt veGiữ chuột trái kéo ném / rê chuột nhẹ qua người Clawd (Hand)Thoát Mini-Game / Laser / VẽEscLệnh trong Terminal/help, /cwd, /ls, /read, /grep, ! <lenh>, /ocr, /see, /chess, /draw, /music, /dj, /guitar, /laser, /ball, /hat, /bonk, /eat
+
+# How to run?
+## Double click at Run-dev.bat 
