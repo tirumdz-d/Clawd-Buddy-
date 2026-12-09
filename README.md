@@ -195,3 +195,6 @@ npm run tauri build
 
 # How to run?
 ## Double click at Run-dev.bat 
+
+# Credits
+Make by Google Neon & Me( Tirum ) , Chatgpt for idea
