@@ -1,0 +1,4572 @@
+
+added 18 packages, and audited 19 packages in 14s
+
+7 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+
+> clawd-desktop-pet@1.0.0 tauri
+> tauri dev
+
+     Running BeforeDevCommand (`npm run dev`)
+
+> clawd-desktop-pet@1.0.0 dev
+> vite
+
+
+  VITE v6.4.6  ready in 373 ms
+
+  ➜  Local:   http://localhost:1420/
+  ➜  Network: use --host to expose
+     Running DevCommand (`cargo  run --no-default-features --color always --`)
+        Info Watching C:\Users\tirum\Downloads\clawd-desktop-pet\clawd-pet\src-tauri for changes...
+    Updating crates.io index
+     Locking 424 packages to highest compatible versions
+      Adding target-lexicon v0.13.5 (available: v0.13.6)
+      Adding windows v0.58.0 (available: v0.101.0)
+  Downloaded alloc-no-stdlib v3.0.0
+  Downloaded schemars v0.8.22
+  Downloaded time v0.3.55
+  Downloaded tinystr v0.8.5
+  Downloaded toml_writer v1.2.0+spec-1.1.0
+  Downloaded utf_types v1.0.0
+  Downloaded url v2.5.9
+  Downloaded webview2-com v0.39.1
+  Downloaded windows-version v0.1.7
+  Downloaded yoke v0.8.4
+  Downloaded zerofrom-derive v0.1.8
+  Downloaded zerovec-derive v0.11.7
+  Downloaded window-vibrancy v0.8.1
+  Downloaded bit-set v0.11.1
+  Downloaded byteorder v1.5.1
+  Downloaded brotli v9.1.5
+  Downloaded cargo_metadata v0.23.1
+  Downloaded cfb v0.14.0
+  Downloaded cookie v0.18.3
+  Downloaded cssparser-macros v0.7.1
+  Downloaded darling_core v0.24.1
+  Downloaded dirs v7.0.0
+  Downloaded derive_more v2.1.1
+  Downloaded dtoa v1.0.11
+  Downloaded embed-resource v3.0.12
+  Downloaded form_urlencoded v1.2.3
+  Downloaded http v1.6.0
+  Downloaded icu_collections v2.4.0
+  Downloaded icu_normalizer_data v2.4.0
+  Downloaded icu_provider v2.4.0
+  Downloaded idna_adapter v1.2.2
+  Downloaded jiff-tzdb v0.1.10
+  Downloaded jiff v1.1.0
+  Downloaded jiff-tzdb-platform v1.0.0
+  Downloaded keyboard-types v0.8.3
+  Downloaded memchr v2.8.4
+  Downloaded phf v0.14.0
+  Downloaded muda v0.22.2
+  Downloaded phf_macros v0.14.0
+  Downloaded plist v1.10.5
+  Downloaded ref-cast-impl v1.0.27
+  Downloaded precomputed-hash v0.1.1
+  Downloaded serde-untagged v0.1.9
+  Downloaded schemars v1.2.3
+  Downloaded serialize-to-javascript v0.1.2
+  Downloaded serde_spanned v1.1.3
+  Downloaded sha2 v0.11.3
+  Downloaded softbuffer v0.4.8
+  Downloaded string_cache_codegen v0.11.2
+  Downloaded tao v0.38.0
+  Downloaded tauri-codegen v2.8.0
+  Downloaded tauri-runtime-wry v2.13.0
+  Downloaded tendril v0.5.1
+  Downloaded toml v1.2.3+spec-1.1.0
+  Downloaded typenum v1.20.1
+  Downloaded uuid v1.29.3
+  Downloaded writeable v0.6.4
+  Downloaded zerofrom v0.1.8
+  Downloaded alloc-stdlib v0.3.0
+  Downloaded block-buffer v0.12.1
+  Downloaded camino v1.2.6
+  Downloaded cc v1.13.0
+  Downloaded crypto-common v0.2.2
+  Downloaded darling v0.24.1
+  Downloaded derive_more-impl v2.1.1
+  Downloaded webview2-com-sys v0.39.1
+  Downloaded dom_query v0.30.0
+  Downloaded find-msvc-tools v0.1.17
+  Downloaded html5ever v0.40.1
+  Downloaded icu_locale_core v2.4.0
+  Downloaded idna v1.1.0
+  Downloaded icu_properties_data v2.4.0
+  Downloaded jiff-core v1.1.0
+  Downloaded json-patch v5.0.0
+  Downloaded markup5ever v0.40.0
+  Downloaded new_debug_unreachable v1.0.6
+  Downloaded phf_generator v0.14.0
+  Downloaded potential_utf v0.1.6
+  Downloaded ref-cast v1.0.27
+  Downloaded schemars_derive v0.8.22
+  Downloaded serde_repr v0.1.21
+  Downloaded serialize-to-javascript-impl v0.1.2
+  Downloaded socket2 v0.6.5
+  Downloaded strsim v0.11.1
+  Downloaded tauri-build v2.8.0
+  Downloaded tauri-utils v2.11.0
+  Downloaded time-macros v0.2.32
+  Downloaded urlpattern v0.6.0
+  Downloaded webview2-com-macros v0.8.1
+  Downloaded zerovec v0.11.9
+  Downloaded wry v0.58.2
+  Downloaded cargo_toml v1.0.1
+  Downloaded brotli-decompressor v6.4.2
+  Downloaded deranged v0.5.9
+  Downloaded cssparser v0.38.0
+  Downloaded dtoa-short v0.3.5
+  Downloaded hex v0.4.3
+  Downloaded infer v0.22.0
+  Downloaded icu_normalizer v2.4.0
+  Downloaded jiff-tzdb v1.0.0
+  Downloaded litemap v0.8.3
+  Downloaded num-conv v0.2.2
+  Downloaded pin-project-lite v0.2.19
+  Downloaded rustc-hash v2.1.4
+  Downloaded serde_derive_internals v0.29.1
+  Downloaded string_cache v0.11.0
+  Downloaded servo_arc v0.5.0
+  Downloaded tauri-macros v2.8.0
+  Downloaded time-core v0.1.9
+  Downloaded utf8_iter v1.1.0
+  Downloaded base64 v0.23.1
+  Downloaded windows-sys v0.101.0
+  Downloaded cargo-platform v0.3.3
+  Downloaded displaydoc v0.2.7
+  Downloaded ctor v1.0.14
+  Downloaded hybrid-array v0.4.15
+  Downloaded ident_case v1.0.1
+  Downloaded jiff-tzdb-platform v0.1.3
+  Downloaded mio v1.2.5
+  Downloaded powerfmt v0.2.1
+  Downloaded selectors v0.41.0
+  Downloaded siphasher v1.0.4
+  Downloaded tauri v2.13.0
+  Downloaded toml_parser v1.1.7+spec-1.1.0
+  Downloaded bit-vec v0.10.2
+  Downloaded windows-link v0.101.0
+  Downloaded const-oid v0.10.3
+  Downloaded dyn-clone v1.0.20
+  Downloaded icu_properties v2.4.0
+  Downloaded jsonptr v0.8.2
+  Downloaded phf_shared v0.14.0
+  Downloaded serde_with v3.25.0
+  Downloaded synstructure v0.14.0
+  Downloaded tray-icon v0.27.0
+  Downloaded zerotrie v0.2.5
+  Downloaded darling_macro v0.24.1
+  Downloaded ico v0.6.0
+  Downloaded mime v0.3.18
+  Downloaded schemars v0.9.0
+  Downloaded tauri-runtime v2.13.0
+  Downloaded yoke-derive v0.8.4
+  Downloaded digest v0.11.3
+  Downloaded jiff-core v0.1.8
+  Downloaded serde_with_macros v3.25.0
+  Downloaded web_atoms v0.3.0
+  Downloaded foldhash v0.2.0
+  Downloaded quick-xml v0.42.0
+  Downloaded bs58 v0.5.1
+  Downloaded phf_codegen v0.14.0
+  Downloaded tauri-winres v0.3.7
+  Downloaded chrono v0.4.45
+  Downloaded static_vcruntime v3.0.0
+  Downloaded jiff v0.2.46
+  Downloaded 153 crates (19.9MiB) in 1m 14s (largest was `webview2-com-sys` at 5.5MiB)
+   Compiling proc-macro2 v1.0.107
+   Compiling quote v1.0.47
+   Compiling unicode-ident v1.0.27
+   Compiling windows-link v0.2.1
+   Compiling serde_core v1.0.229
+   Compiling memchr v2.8.4
+   Compiling smallvec v1.16.6
+   Compiling cfg-if v1.0.5
+   Compiling litemap v0.8.3
+   Compiling writeable v0.6.4
+   Compiling siphasher v1.0.4
+   Compiling utf_types v1.0.0
+   Compiling phf_shared v0.14.0
+   Compiling stable_deref_trait v1.2.1
+   Compiling fastrand v2.5.0
+   Compiling utf8_iter v1.1.0
+   Compiling icu_properties_data v2.4.0
+   Compiling icu_normalizer_data v2.4.0
+   Compiling itoa v1.0.19
+   Compiling phf_generator v0.14.0
+   Compiling thiserror v2.0.21
+   Compiling zmij v1.0.23
+   Compiling num-conv v0.2.2
+   Compiling time-core v0.1.9
+   Compiling serde v1.0.229
+   Compiling parking_lot_core v0.9.12
+   Compiling strsim v0.11.1
+   Compiling scopeguard v1.2.0
+   Compiling typeid v1.0.3
+   Compiling winnow v1.0.5
+   Compiling deranged v0.5.9
+   Compiling ident_case v1.0.1
+error: only metadata stub found for `rlib` dependency `core` please provide path to the corresponding .rmeta file with full metadata
+
+error: cannot resolve a prelude import
+
+error: cannot find attribute `derive` in this scope
+  --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ident_case-1.0.1\src\lib.rs:31:3
+   |
+31 | #[derive(Debug, PartialEq, Eq, Clone, Copy)]
+   |   ^^^^^^
+
+error[E0405]: cannot find trait `AsRef` in this scope
+  --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ident_case-1.0.1\src\lib.rs:51:32
+   |
+51 |     pub fn apply_to_variant<S: AsRef<str>>(&self, variant: S) -> String {
+   |                                ^^^^^ not found in this scope
+
+error[E0425]: cannot find type `String` in this scope
+  --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ident_case-1.0.1\src\lib.rs:51:66
+   |
+51 |     pub fn apply_to_variant<S: AsRef<str>>(&self, variant: S) -> String {
+   |                                                                  ^^^^^^ not found in this scope
+
+error[E0405]: cannot find trait `AsRef` in this scope
+  --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ident_case-1.0.1\src\lib.rs:74:30
+   |
+74 |     pub fn apply_to_field<S: AsRef<str>>(&self, field: S) -> String {
+   |                              ^^^^^ not found in this scope
+
+error[E0425]: cannot find type `String` in this scope
+  --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ident_case-1.0.1\src\lib.rs:74:62
+   |
+74 |     pub fn apply_to_field<S: AsRef<str>>(&self, field: S) -> String {
+   |                                                              ^^^^^^ not found in this scope
+
+error[E0425]: cannot find type `Result` in this scope
+   --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ident_case-1.0.1\src\lib.rs:107:42
+    |
+107 |     fn from_str(rename_all_str: &str) -> Result<Self, Self::Err> {
+    |                                          ^^^^^^ not found in this scope
+
+error[E0405]: cannot find trait `Default` in this scope
+   --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ident_case-1.0.1\src\lib.rs:120:6
+    |
+120 | impl Default for RenameRule {
+    |      ^^^^^^^ not found in this scope
+
+memory allocation of 1589264 bytes failed
+stack backtrace:
+error[E0786]: found invalid metadata files for crate `compiler_builtins`
+  |
+  = note: failed to mmap rmeta metadata: 'C:\Users\tirum\.rustup\toolchains\stable-x86_64-pc-windows-gnu\lib\rustlib\x86_64-pc-windows-gnu\lib\libcompiler_builtins-361d9253e271bd9c.rmeta'
+  = note: failed to mmap file 'C:\Users\tirum\.rustup\toolchains\stable-x86_64-pc-windows-gnu\lib\rustlib\x86_64-pc-windows-gnu\lib\libcompiler_builtins-361d9253e271bd9c.rlib': The paging file is too small for this operation to complete. (os error 1455)
+
+error: requires `RangeTo` lang_item
+  --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ident_case-1.0.1\src\lib.rs:57:34
+   |
+57 |             CamelCase => variant[..1].to_ascii_lowercase() + &variant[1..],
+   |                                  ^^^
+
+error: linking with `x86_64-w64-mingw32-gcc` failed: exit code: 1
+  |
+  = note: "x86_64-w64-mingw32-gcc" "-fno-use-linker-plugin" "-Wl,--dynamicbase" "-Wl,--disable-auto-image-base" "-m64" "-Wl,--high-entropy-va" "<sysroot>\\lib\\rustlib\\x86_64-pc-windows-gnu\\lib\\self-contained\\crt2.o" "C:\\Users\\tirum\\Downloads\\clawd-desktop-pet\\clawd-pet\\src-tauri\\target\\debug\\build\\typeid/9fe183fe2890d873\\out\\rustc1uafAX\\symbols.o" "<2 object files omitted>" "-Wl,-Bstatic" "<sysroot>\\lib\\rustlib\\x86_64-pc-windows-gnu\\lib/{libstd-*,libpanic_unwind-*,libobject-*,libmemchr-*,libaddr2line-*,libgimli-*,libcfg_if-*,libwindows_link-*,librustc_demangle-*,libstd_detect-*,libhashbrown-*,librustc_std_workspace_alloc-*,libminiz_oxide-*,libadler2-*,libunwind-*,liblibc-*,librustc_std_workspace_core-*,liballoc-*,libcore-*,libcompiler_builtins-*}.rlib" "-Wl,-Bdynamic" "-lkernel32" "-lkernel32" "-lntdll" "-luserenv" "-lws2_32" "-ldbghelp" "-lsynchronization" "-lgcc_eh" "-l:libpthread.a" "-lmsvcrt" "-lmingwex" "-lmingw32" "-lgcc" "-lmsvcrt" "-lmingwex" "-luser32" "-lkernel32" "-Wl,--nxcompat" "-nostartfiles" "-L" "<sysroot>\\lib\\rustlib\\x86_64-pc-windows-gnu\\lib\\self-contained" "-o" "C:\\Users\\tirum\\Downloads\\clawd-desktop-pet\\clawd-pet\\src-tauri\\target\\debug\\build\\typeid/9fe183fe2890d873\\out\\build_script_build.exe" "-Wl,--gc-sections" "-nodefaultlibs"
+  = note: some arguments are omitted. use `--verbose` to show all linker arguments
+  = note:
+
+error[E0433]: cannot find type `String` in this scope
+  --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ident_case-1.0.1\src\lib.rs:59:33
+   |
+59 |                 let mut snake = String::new();
+   |                                 ^^^^^^ use of undeclared type `String`
+
+error[E0433]: cannot find type `String` in this scope
+  --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ident_case-1.0.1\src\lib.rs:80:34
+   |
+80 |                 let mut pascal = String::new();
+   |                                  ^^^^^^ use of undeclared type `String`
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Ok` in this scope
+   --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ident_case-1.0.1\src\lib.rs:109:28
+    |
+109 |             "lowercase" => Ok(LowerCase),
+    |                            ^^ not found in this scope
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Ok` in this scope
+   --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ident_case-1.0.1\src\lib.rs:110:29
+    |
+110 |             "PascalCase" => Ok(PascalCase),
+    |                             ^^ not found in this scope
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Ok` in this scope
+   --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ident_case-1.0.1\src\lib.rs:111:28
+    |
+111 |             "camelCase" => Ok(CamelCase),
+    |                            ^^ not found in this scope
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Ok` in this scope
+   --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ident_case-1.0.1\src\lib.rs:112:29
+    |
+112 |             "snake_case" => Ok(SnakeCase),
+    |                             ^^ not found in this scope
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Ok` in this scope
+   --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ident_case-1.0.1\src\lib.rs:113:39
+    |
+113 |             "SCREAMING_SNAKE_CASE" => Ok(ScreamingSnakeCase),
+    |                                       ^^ not found in this scope
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Ok` in this scope
+   --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ident_case-1.0.1\src\lib.rs:114:29
+    |
+114 |             "kebab-case" => Ok(KebabCase),
+    |                             ^^ not found in this scope
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Err` in this scope
+   --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ident_case-1.0.1\src\lib.rs:115:18
+    |
+115 |             _ => Err(()),
+    |                  ^^^ not found in this scope
+
+Some errors have detailed explanations: E0405, E0425, E0433, E0786.
+For more information about an error, try `rustc --explain E0405`.
+error: could not compile `typeid` (build script) due to 1 previous error
+warning: build failed, waiting for other jobs to finish...
+error: could not compile `ident_case` (lib) due to 20 previous errors
+error: cannot find attribute `derive` in this scope
+ --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\unsafe_wrapper.rs:5:3
+  |
+5 | #[derive(Clone, Copy, PartialEq, Eq, PartialOrd, Ord, Hash)]
+  |   ^^^^^^
+  |
+help: consider importing this attribute macro
+  |
+4 + use core::derive;
+  |
+
+error: cannot find attribute `derive` in this scope
+  --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:78:3
+   |
+78 | #[derive(Debug, Clone, Copy, PartialEq, Eq)]
+   |   ^^^^^^
+   |
+help: consider importing this attribute macro
+   |
+14 + use core::derive;
+   |
+
+error: cannot find attribute `derive` in this scope
+   --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:109:3
+    |
+109 | #[derive(Debug, Clone, PartialEq, Eq)]
+    |   ^^^^^^
+    |
+help: consider importing this attribute macro
+    |
+ 14 + use core::derive;
+    |
+
+error: cannot find macro `concat` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:213:17
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 213 |           #[doc = concat!("Equivalent to `", stringify!($type), "`")]
+     |                   ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::concat;
+     |
+
+error: cannot find macro `concat` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:217:17
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 217 |           #[doc = concat!("Equivalent to `", stringify!($optional_type), "`")]
+     |                   ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::concat;
+     |
+
+error: cannot find attribute `derive` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:229:11
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 229 |           #[derive(Clone, Copy, Eq, Ord, Hash)]
+     |             ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this attribute macro
+     |
+  14 + use core::derive;
+     |
+
+error: cannot find macro `concat` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:222:17
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 222 |           #[doc = concat!(
+     |                   ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::concat;
+     |
+
+error: cannot find attribute `derive` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:257:11
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 257 |           #[derive(Clone, Copy, Eq, Hash)]
+     |             ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this attribute macro
+     |
+  14 + use core::derive;
+     |
+
+error: cannot find macro `concat` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:234:17
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 234 |           #[doc = concat!(
+     |                   ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::concat;
+     |
+
+error: cannot find macro `concat` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:242:17
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 242 |           #[doc = concat!(
+     |                   ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::concat;
+     |
+
+error: cannot find macro `concat` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:255:17
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 255 |           #[doc = concat!("obtained with [`", stringify!($optional_type), "::get`].")]
+     |                   ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::concat;
+     |
+
+error: cannot find macro `concat` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:263:21
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 263 |               #[doc = concat!("A ", stringify!($type), " that is always `VALUE`.")]
+     |                       ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::concat;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:305:25
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 305 |                   const { assert!(MIN <= MAX); }
+     |                           ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+   0:     0x7ffec5bc876b - std[44a6e0e0221f2319]::backtrace_rs::backtrace::win64::trace
+                               at /rustc/0ef1bc386059596dada8fb65b50425aab2ea637a/library/std\src\..\..\backtrace\src\backtrace/win64.rs:85:14
+   1:     0x7ffec5bc876b - std[44a6e0e0221f2319]::backtrace_rs::backtrace::trace_unsynchronized::<std[44a6e0e0221f2319]::sys::backtrace::_print_fmt::{closure#1}>
+                               at /rustc/0ef1bc386059596dada8fb65b50425aab2ea637a/library/std\src\..\..\backtrace\src\backtrace/mod.rs:66:14
+error: cannot find macro `concat` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:318:21
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 318 |               #[doc = concat!("use [`", stringify!($type), "::get_without_hint`].")]
+     |                       ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::concat;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:322:25
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 322 |                   const { assert!(MIN <= MAX); }
+     |                           ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `concat` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:330:21
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 330 |               #[doc = concat!("The returned value is identical to [`", stringify!($type), "::get`].")]
+     |                       ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::concat;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:336:25
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 336 |                   const { assert!(MIN <= MAX); }
+     |                           ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+   2:     0x7ffec5bc876b - std[44a6e0e0221f2319]::sys::backtrace::_print_fmt
+                               at /rustc/0ef1bc386059596dada8fb65b50425aab2ea637a/library/std\src\sys/backtrace.rs:74:9
+   3:     0x7ffec5bc876b - <<std[44a6e0e0221f2319]::sys::backtrace::BacktraceLock>::print::DisplayBacktrace as core[cf36bb258d0bf9e6]::fmt::Display>::fmt
+                               at /rustc/0ef1bc386059596dada8fb65b50425aab2ea637a/library/std\src\sys/backtrace.rs:44:26
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:343:25
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 343 |                   const { assert!(MIN <= MAX); }
+     |                           ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+   4:     0x7ffec5c0c3ae - <core[cf36bb258d0bf9e6]::fmt::rt::Argument>::fmt
+                               at /rustc/0ef1bc386059596dada8fb65b50425aab2ea637a/library/core\src\fmt/rt.rs:152:76
+   5:     0x7ffec5c0c3ae - core[cf36bb258d0bf9e6]::fmt::write
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:353:25
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 353 |                   const { assert!(MIN <= MAX); }
+     |                           ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+   6:     0x7ffec5bd7c8d - core[cf36bb258d0bf9e6]::io::write::default_write_fmt::<std[44a6e0e0221f2319]::sys::stdio::windows::Stderr>
+                               at /rustc/0ef1bc386059596dada8fb65b50425aab2ea637a/library/core\src\io/write.rs:402:11
+   7:     0x7ffec5bd7c8d - <std[44a6e0e0221f2319]::sys::stdio::windows::Stderr as core[cf36bb258d0bf9e6]::io::write::Write>::write_fmt
+                               at /rustc/0ef1bc386059596dada8fb65b50425aab2ea637a/library/core\src\io/write.rs:335:13
+   8:     0x7ffec5bbad4b - <std[44a6e0e0221f2319]::sys::backtrace::BacktraceLock>::print
+                               at /rustc/0ef1bc386059596dada8fb65b50425aab2ea637a/library/std\src\sys/backtrace.rs:47:9
+   9:     0x7ffec5bbad4b - std[44a6e0e0221f2319]::alloc::default_alloc_error_hook
+                               at /rustc/0ef1bc386059596dada8fb65b50425aab2ea637a/library/std\src/alloc.rs:417:23
+  10:     0x7ffec5b95eac - std[44a6e0e0221f2319]::alloc::rust_oom::{closure#0}
+                               at /rustc/0ef1bc386059596dada8fb65b50425aab2ea637a/library/std\src/alloc.rs:448:9
+  11:     0x7ffec5b8bb0f - std[44a6e0e0221f2319]::sys::backtrace::__rust_end_short_backtrace::<std[44a6e0e0221f2319]::alloc::rust_oom::{closure#0}, !>
+                               at /rustc/0ef1bc386059596dada8fb65b50425aab2ea637a/library/std\src\sys/backtrace.rs:182:18
+  12:     0x7ffec5bbadcb - std[44a6e0e0221f2319]::alloc::rust_oom
+                               at /rustc/0ef1bc386059596dada8fb65b50425aab2ea637a/library/std\src/alloc.rs:444:5
+  13:     0x7ffec5b96d68 - __rustc[45371133cddedda4]::__rust_alloc_error_handler
+                               at /rustc/0ef1bc386059596dada8fb65b50425aab2ea637a/library/std\src/alloc.rs:443:1
+  14:     0x7ffec5c000bd - alloc[5af4426d2f1e4e49]::alloc::handle_alloc_error::rt_error
+                               at /rustc/0ef1bc386059596dada8fb65b50425aab2ea637a/library/alloc\src/alloc.rs:678:13
+  15:     0x7ffec5c000bd - alloc[5af4426d2f1e4e49]::alloc::handle_alloc_error
+                               at /rustc/0ef1bc386059596dada8fb65b50425aab2ea637a/library/alloc\src/alloc.rs:684:9
+  16:     0x7ffec5bf76a5 - <hashbrown[2b23ffcbfa8c2d31]::raw::Fallibility>::alloc_err
+                               at /cargo/registry/25cdd57fae9f0462\hashbrown-0.17.1/src/raw.rs:45:40
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:367:21
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 367 |                       assert!(MIN <= VALUE);
+     |                       ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+  17:     0x7ffec4550a22 - <hashbrown[2b23ffcbfa8c2d31]::raw::RawTable<((rustc_middle[1a986d8ce24d64b5]::ty::TypingEnv, rustc_type_ir[ff4ca490ce581c75]::predicate::TraitClause<rustc_middle[1a986d8ce24d64b5]::ty::context::TyCtxt>), rustc_middle[1a986d8ce24d64b5]::traits::cache::WithDepNode<core[cf36bb258d0bf9e6]::result::Result<core[cf36bb258d0bf9e6]::option::Option<rustc_middle[1a986d8ce24d64b5]::traits::select::SelectionCandidate>, rustc_middle[1a986d8ce24d64b5]::traits::SelectionError>>)>>::reserve_rehash::<hashbrown[2b23ffcbfa8c2d31]::map::make_hasher<(rustc_middle[1a986d8ce24d64b5]::ty::TypingEnv, rustc_type_ir[ff4ca490ce581c75]::predicate::TraitClause<rustc_middle[1a986d8ce24d64b5]::ty::context::TyCtxt>), rustc_middle[1a986d8ce24d64b5]::traits::cache::WithDepNode<core[cf36bb258d0bf9e6]::result::Result<core[cf36bb258d0bf9e6]::option::Option<rustc_middle[1a986d8ce24d64b5]::traits::select::SelectionCandidate>, rustc_middle[1a986d8ce24d64b5]::traits::SelectionError>>, rustc_hash[6536eb344eb066bc]::FxBuildHasher>::{closure#0}>
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:368:21
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 368 |                       assert!(VALUE <= MAX);
+     |                       ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:377:25
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 377 |                   const { assert!(MIN <= MAX); }
+     |                           ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+  18:     0x7ffec456936a - <rustc_middle[1a986d8ce24d64b5]::traits::cache::WithDepNodeCache<(rustc_middle[1a986d8ce24d64b5]::ty::TypingEnv, rustc_type_ir[ff4ca490ce581c75]::predicate::TraitClause<rustc_middle[1a986d8ce24d64b5]::ty::context::TyCtxt>), core[cf36bb258d0bf9e6]::result::Result<core[cf36bb258d0bf9e6]::option::Option<rustc_middle[1a986d8ce24d64b5]::traits::select::SelectionCandidate>, rustc_middle[1a986d8ce24d64b5]::traits::SelectionError>>>::insert
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:400:25
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 400 |                   const { assert!(MIN <= MAX); }
+     |                           ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+  19:     0x7ffec467e4c0 - <rustc_trait_selection[aebfe29c420b1e52]::traits::select::SelectionContext>::candidate_from_obligation
+  20:     0x7ffec467d088 - <rustc_trait_selection[aebfe29c420b1e52]::traits::select::SelectionContext>::poly_select
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:413:21
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 413 |                       assert!(MIN <= MAX);
+     |                       ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+  21:     0x7ffec47683bc - <rustc_trait_selection[aebfe29c420b1e52]::traits::fulfill::FulfillProcessor>::process_trait_obligation
+  22:     0x7ffec477dc84 - <rustc_trait_selection[aebfe29c420b1e52]::traits::fulfill::FulfillProcessor as rustc_data_structures[e6702443d27a8020]::obligation_forest::ObligationProcessor>::process_obligation
+  23:     0x7ffec4856304 - <rustc_data_structures[e6702443d27a8020]::obligation_forest::ObligationForest<rustc_trait_selection[aebfe29c420b1e52]::traits::fulfill::PendingPredicateObligation>>::process_obligations::<rustc_trait_selection[aebfe29c420b1e52]::traits::fulfill::FulfillProcessor>
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:414:21
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 414 |                       assert!(NEW_MIN <= NEW_MAX);
+     |                       ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:415:21
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 415 |                       assert!(NEW_MIN <= MIN);
+     |                       ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:416:21
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 416 |                       assert!(NEW_MAX >= MAX);
+     |                       ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+  24:     0x7ffec239a348 - <rustc_trait_selection[aebfe29c420b1e52]::traits::engine::FulfillmentEngine<rustc_trait_selection[aebfe29c420b1e52]::traits::FulfillmentError> as rustc_infer[2d973e187609852e]::traits::engine::TraitEngine<rustc_trait_selection[aebfe29c420b1e52]::traits::FulfillmentError>>::try_evaluate_obligations
+  25:     0x7ffec2036db7 - <rustc_hir_typeck[bac7735d9bc4e866]::fn_ctxt::FnCtxt>::deeply_resolve_ignoring_regions_with_obligations::<rustc_middle[1a986d8ce24d64b5]::ty::Ty>
+  26:     0x7ffec2074f43 - <rustc_hir_typeck[bac7735d9bc4e866]::fn_ctxt::FnCtxt>::check_expr_with_expectation_and_args
+  27:     0x7ffec20b4d27 - <rustc_hir_typeck[bac7735d9bc4e866]::fn_ctxt::FnCtxt>::check_expr_block
+  28:     0x7ffec2075472 - <rustc_hir_typeck[bac7735d9bc4e866]::fn_ctxt::FnCtxt>::check_expr_with_expectation_and_args
+  29:     0x7ffec2073149 - <rustc_hir_typeck[bac7735d9bc4e866]::fn_ctxt::FnCtxt>::check_return_or_body_tail
+  30:     0x7ffec23f2fe2 - rustc_hir_typeck[bac7735d9bc4e866]::check::check_fn
+  31:     0x7ffec21f7c12 - rustc_hir_typeck[bac7735d9bc4e866]::typeck_with_inspect
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:431:21
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 431 |                       assert!(MIN <= MAX);
+     |                       ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+  32:     0x7ffec3fcb60b - rustc_query_impl[2843d1f9f615dbfc]::query_vtables::typeck_root::invoke_provider_fn::__rust_begin_short_backtrace
+  33:     0x7ffec3c0fb4d - rustc_query_impl[2843d1f9f615dbfc]::execution::try_execute_query::<rustc_data_structures[e6702443d27a8020]::vec_cache::VecCache<rustc_span[91d378c061aea5ea]::def_id::LocalDefId, rustc_middle[1a986d8ce24d64b5]::query::erase::ErasedData<[u8; 8usize]>, rustc_middle[1a986d8ce24d64b5]::dep_graph::graph::DepNodeIndex>, false>
+  34:     0x7ffec3e58f78 - rustc_query_impl[2843d1f9f615dbfc]::query_vtables::typeck_root::execute_query_non_incr::__rust_end_short_backtrace
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:432:21
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 432 |                       assert!(NEW_MIN <= NEW_MAX);
+     |                       ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+  35:     0x7ffec2555501 - <rustc_middle[1a986d8ce24d64b5]::query::calls::TyCtxtEnsureOk>::typeck::<rustc_span[91d378c061aea5ea]::def_id::LocalDefId>
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:433:21
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 433 |                       assert!(NEW_MIN >= MIN);
+     |                       ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:434:21
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 434 |                       assert!(NEW_MAX <= MAX);
+     |                       ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:451:21
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 451 |                       assert!(MIN <= MAX);
+     |                       ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+  36:     0x7ffec266264c - <rustc_middle[1a986d8ce24d64b5]::ty::context::TyCtxt>::par_hir_body_owners::<rustc_hir_analysis[ae44dc00834be002]::check_crate::{closure#1}>::{closure#0}
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:452:21
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 452 |                       assert!(NEW_MIN <= NEW_MAX);
+     |                       ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+  37:     0x7ffec265be1c - rustc_data_structures[e6702443d27a8020]::sync::parallel::par_for_each_in::<&rustc_span[91d378c061aea5ea]::def_id::LocalDefId, &[rustc_span[91d378c061aea5ea]::def_id::LocalDefId], <rustc_middle[1a986d8ce24d64b5]::ty::context::TyCtxt>::par_hir_body_owners<rustc_hir_analysis[ae44dc00834be002]::check_crate::{closure#1}>::{closure#0}>
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:453:21
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 453 |                       assert!(NEW_MIN >= MIN);
+     |                       ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:454:21
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 454 |                       assert!(NEW_MAX <= MAX);
+     |                       ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+  38:     0x7ffec277703e - rustc_hir_analysis[ae44dc00834be002]::check_crate
+  39:     0x7ffec1af1a4d - rustc_interface[d2ebe3952c53e2b7]::passes::analysis
+  40:     0x7ffec3f3206a - rustc_query_impl[2843d1f9f615dbfc]::query_vtables::analysis::invoke_provider_fn::__rust_begin_short_backtrace
+  41:     0x7ffec3c30ad2 - rustc_query_impl[2843d1f9f615dbfc]::execution::try_execute_query::<rustc_middle[1a986d8ce24d64b5]::query::caches::SingleCache<rustc_middle[1a986d8ce24d64b5]::query::erase::ErasedData<[u8; 0usize]>>, false>
+  42:     0x7ffec4035842 - rustc_query_impl[2843d1f9f615dbfc]::query_vtables::analysis::execute_query_non_incr::__rust_end_short_backtrace
+  43:     0x7ffec18cb954 - <std[44a6e0e0221f2319]::thread::local::LocalKey<core[cf36bb258d0bf9e6]::cell::Cell<*const ()>>>::with::<rustc_middle[1a986d8ce24d64b5]::ty::context::tls::enter_context<<rustc_middle[1a986d8ce24d64b5]::ty::context::GlobalCtxt>::enter<rustc_interface[d2ebe3952c53e2b7]::passes::create_and_enter_global_ctxt<core[cf36bb258d0bf9e6]::option::Option<rustc_interface[d2ebe3952c53e2b7]::queries::Linker>, rustc_driver_impl[71f9801a0bbf50c7]::run_compiler::{closure#0}::{closure#1}>::{closure#2}, core[cf36bb258d0bf9e6]::option::Option<rustc_interface[d2ebe3952c53e2b7]::queries::Linker>>::{closure#1}, core[cf36bb258d0bf9e6]::option::Option<rustc_interface[d2ebe3952c53e2b7]::queries::Linker>>::{closure#0}, core[cf36bb258d0bf9e6]::option::Option<rustc_interface[d2ebe3952c53e2b7]::queries::Linker>>
+error: cannot find macro `concat` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:479:21
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 479 |               #[doc = concat!("# use deranged::", stringify!($type), ";")]
+     |                       ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::concat;
+     |
+
+  44:     0x7ffec185f700 - <rustc_middle[1a986d8ce24d64b5]::ty::context::TyCtxt>::create_global_ctxt::<core[cf36bb258d0bf9e6]::option::Option<rustc_interface[d2ebe3952c53e2b7]::queries::Linker>, rustc_interface[d2ebe3952c53e2b7]::passes::create_and_enter_global_ctxt<core[cf36bb258d0bf9e6]::option::Option<rustc_interface[d2ebe3952c53e2b7]::queries::Linker>, rustc_driver_impl[71f9801a0bbf50c7]::run_compiler::{closure#0}::{closure#1}>::{closure#2}>
+  45:     0x7ffec192e037 - rustc_interface[d2ebe3952c53e2b7]::passes::create_and_enter_global_ctxt::<core[cf36bb258d0bf9e6]::option::Option<rustc_interface[d2ebe3952c53e2b7]::queries::Linker>, rustc_driver_impl[71f9801a0bbf50c7]::run_compiler::{closure#0}::{closure#1}>
+  46:     0x7ffec18fdf95 - rustc_interface[d2ebe3952c53e2b7]::interface::run_compiler::<(), rustc_driver_impl[71f9801a0bbf50c7]::run_compiler::{closure#0}>::{closure#2}
+  47:     0x7ffec18f1009 - rustc_span[91d378c061aea5ea]::create_session_globals_then::<(), rustc_interface[d2ebe3952c53e2b7]::util::run_in_thread_with_globals<rustc_interface[d2ebe3952c53e2b7]::util::run_in_thread_pool_with_globals<rustc_interface[d2ebe3952c53e2b7]::interface::run_compiler<(), rustc_driver_impl[71f9801a0bbf50c7]::run_compiler::{closure#0}>::{closure#2}, ()>::{closure#0}, ()>::{closure#0}::{closure#0}::{closure#0}>
+  48:     0x7ffec18bcaa4 - std[44a6e0e0221f2319]::sys::backtrace::__rust_begin_short_backtrace::<rustc_interface[d2ebe3952c53e2b7]::util::run_in_thread_with_globals<rustc_interface[d2ebe3952c53e2b7]::util::run_in_thread_pool_with_globals<rustc_interface[d2ebe3952c53e2b7]::interface::run_compiler<(), rustc_driver_impl[71f9801a0bbf50c7]::run_compiler::{closure#0}>::{closure#2}, ()>::{closure#0}, ()>::{closure#0}::{closure#0}, ()>
+  49:     0x7ffec18d3b9c - <std[44a6e0e0221f2319]::thread::lifecycle::spawn_unchecked<rustc_interface[d2ebe3952c53e2b7]::util::run_in_thread_with_globals<rustc_interface[d2ebe3952c53e2b7]::util::run_in_thread_pool_with_globals<rustc_interface[d2ebe3952c53e2b7]::interface::run_compiler<(), rustc_driver_impl[71f9801a0bbf50c7]::run_compiler::{closure#0}>::{closure#2}, ()>::{closure#0}, ()>::{closure#0}::{closure#0}, ()>::{closure#1} as core[cf36bb258d0bf9e6]::ops::function::FnOnce<()>>::call_once::{shim:vtable#0}
+error: cannot find macro `concat` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:480:21
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 480 |               #[doc = concat!(
+     |                       ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::concat;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:490:25
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 490 |                   const { assert!(MIN <= MAX); }
+     |                           ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+  50:     0x7ffec5bc59b3 - <alloc[5af4426d2f1e4e49]::boxed::Box<dyn core[cf36bb258d0bf9e6]::ops::function::FnOnce<(), Output = ()> + core[cf36bb258d0bf9e6]::marker::Send> as core[cf36bb258d0bf9e6]::ops::function::FnOnce<()>>::call_once
+                               at /rustc/0ef1bc386059596dada8fb65b50425aab2ea637a/library/alloc\src/boxed.rs:2395:9
+  51:     0x7ffec5bc59b3 - <std[44a6e0e0221f2319]::sys::thread::windows::Thread>::new::thread_start
+                               at /rustc/0ef1bc386059596dada8fb65b50425aab2ea637a/library/std\src\sys\thread/windows.rs:58:13
+  52:     0x7fffef5ddda7 - <unknown>
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:510:25
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 510 |                   const { assert!(MIN <= MAX); }
+     |                           ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+  53:     0x7ffff0539c5c - <unknown>
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:524:25
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 524 |                   const { assert!(MIN <= MAX); }
+     |                           ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:536:25
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 536 |                   const { assert!(MIN <= MAX); }
+     |                           ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:550:25
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 550 |                   const { assert!(MIN <= MAX); }
+     |                           ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:562:25
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 562 |                   const { assert!(MIN <= MAX); }
+     |                           ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:576:25
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 576 |                   const { assert!(MIN <= MAX); }
+     |                           ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:588:25
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 588 |                   const { assert!(MIN <= MAX); }
+     |                           ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:603:25
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 603 |                   const { assert!(MIN <= MAX); }
+     |                           ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:616:25
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 616 |                   const { assert!(MIN <= MAX); }
+     |                           ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:631:25
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 631 |                   const { assert!(MIN <= MAX); }
+     |                           ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:651:25
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 651 |                   const { assert!(MIN <= MAX); }
+     |                           ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:662:25
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 662 |                   const { assert!(MIN <= MAX); }
+     |                           ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:677:25
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 677 |                   const { assert!(MIN <= MAX); }
+     |                           ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:690:25
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 690 |                   const { assert!(MIN <= MAX); }
+     |                           ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:705:25
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 705 |                   const { assert!(MIN <= MAX); }
+     |                           ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:720:25
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 720 |                   const { assert!(MIN <= MAX); }
+     |                           ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:733:25
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 733 |                   const { assert!(MIN <= MAX); }
+     |                           ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:745:21
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 745 |                       assert!(MIN <= MAX);
+     |                       ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:752:25
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 752 |                           assert!(MAX == 0);
+     |                           ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:764:25
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 764 |                   const { assert!(MIN <= MAX); }
+     |                           ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:778:25
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 778 |                   const { assert!(MIN <= MAX); }
+     |                           ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:792:25
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 792 |                   const { assert!(MIN <= MAX); }
+     |                           ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:806:25
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 806 |                   const { assert!(MIN <= MAX); }
+     |                           ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:860:25
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 860 |                   const { assert!(MIN <= MAX); }
+     |                           ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:874:25
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 874 |                   const { assert!(MIN <= MAX); }
+     |                           ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:886:25
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 886 |                   const { assert!(MIN <= MAX); }
+     |                           ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:895:25
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 895 |                   const { assert!(MIN <= MAX); }
+     |                           ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:923:25
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 923 |                   const { assert!(MIN <= MAX); }
+     |                           ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:932:25
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 932 |                   const { assert!(MIN <= MAX); }
+     |                           ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:989:25
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 989 |                   const { assert!(MIN <= MAX); }
+     |                           ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1039:25
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1039 |                   const { assert!(MIN <= MAX); }
+     |                           ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1090:25
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1090 |                   const { assert!(MIN <= MAX); }
+     |                           ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1114:25
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1114 |                   const { assert!(MIN <= MAX); }
+     |                           ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `panic` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1135:53
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1135 |                   ($internal::MIN, $internal::MAX) => panic!("type has no niche"),
+     |                                                       ^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::panic;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1148:25
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1148 |                   const { assert!(MIN <= MAX); }
+     |                           ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1155:25
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1155 |                   const { assert!(MIN <= MAX); }
+     |                           ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1174:25
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1174 |                   const { assert!(MIN <= MAX); }
+     |                           ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1183:25
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1183 |                   const { assert!(MIN <= MAX); }
+     |                           ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `concat` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1192:21
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1192 |               #[doc = concat!(
+     |                       ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::concat;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1197:25
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1197 |                   const { assert!(MIN <= MAX); }
+     |                           ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `concat` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1203:21
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1203 |               #[doc = concat!(
+     |                       ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::concat;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1212:25
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1212 |                   const { assert!(MIN <= MAX); }
+     |                           ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1219:25
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1219 |                   const { assert!(MIN <= MAX); }
+     |                           ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1226:25
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1226 |                   const { assert!(MIN <= MAX); }
+     |                           ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1234:25
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1234 |                   const { assert!(MIN <= MAX); }
+     |                           ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1242:25
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1242 |                   const { assert!(MIN <= MAX); }
+     |                           ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1250:25
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1250 |                   const { assert!(MIN <= MAX); }
+     |                           ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1285:25
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1285 |                   const { assert!(MIN <= MAX); }
+     |                           ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1293:25
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1293 |                   const { assert!(MIN <= MAX); }
+     |                           ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1301:25
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1301 |                   const { assert!(MIN <= MAX); }
+     |                           ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1315:21
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1315 |                       assert!(MIN_A <= MAX_A);
+     |                       ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1316:21
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1316 |                       assert!(MIN_B <= MAX_B);
+     |                       ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1331:21
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1331 |                       assert!(MIN_A <= MAX_A);
+     |                       ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1332:21
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1332 |                       assert!(MIN_B <= MAX_B);
+     |                       ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1347:21
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1347 |                       assert!(MIN_A <= MAX_A);
+     |                       ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1348:21
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1348 |                       assert!(MIN_B <= MAX_B);
+     |                       ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1363:21
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1363 |                       assert!(MIN_A <= MAX_A);
+     |                       ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1364:21
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1364 |                       assert!(MIN_B <= MAX_B);
+     |                       ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1384:25
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1384 |                   const { assert!(MIN <= MAX); }
+     |                           ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1400:25
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1400 |                   const { assert!(MIN <= MAX); }
+     |                           ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1408:25
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1408 |                   const { assert!(MIN <= MAX); }
+     |                           ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1416:25
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1416 |                   const { assert!(MIN <= MAX); }
+     |                           ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1424:25
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1424 |                   const { assert!(MIN <= MAX); }
+     |                           ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1432:25
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1432 |                   const { assert!(MIN <= MAX); }
+     |                           ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1440:25
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1440 |                   const { assert!(MIN <= MAX); }
+     |                           ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1464:25
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1464 |                   const { assert!(MIN <= MAX); }
+     |                           ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1475:25
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1475 |                   const { assert!(MIN <= MAX); }
+     |                           ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1486:25
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1486 |                   const { assert!(MIN <= MAX); }
+     |                           ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1500:25
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1500 |                   const { assert!(MIN <= MAX); }
+     |                           ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1510:25
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1510 |                   const { assert!(MIN <= MAX); }
+     |                           ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1520:25
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1520 |                   const { assert!(MIN <= MAX); }
+     |                           ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1546:21
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1546 |                       assert!(MIN_SRC <= MAX_SRC, "source range is invalid");
+     |                       ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1547:21
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1547 |                       assert!(MIN_DST <= MAX_DST, "target range is invalid");
+     |                       ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1552:29
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1552 |                               assert!(
+     |                               ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1556:29
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1556 |                               assert!(
+     |                               ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1563:29
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1563 |                               assert!(
+     |                               ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1567:29
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1567 |                               assert!(
+     |                               ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1574:29
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1574 |                               assert!(
+     |                               ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1578:29
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1578 |                               assert!(
+     |                               ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1587:29
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1587 |                               assert!(
+     |                               ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1591:29
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1591 |                               assert!(
+     |                               ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: could not compile `serde_core` (lib)
+
+Caused by:
+  process didn't exit successfully: `C:\Users\tirum\.rustup\toolchains\stable-x86_64-pc-windows-gnu\bin\rustc.exe --crate-name serde_core --edition=2021 C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde_core-1.0.229\src\lib.rs --error-format=json --json=diagnostic-rendered-ansi,artifacts,future-incompat,unused-externs-silent --crate-type lib --emit=dep-info,metadata,link -C embed-bitcode=no -C debuginfo=2 --cfg "feature=\"alloc\"" --cfg "feature=\"rc\"" --cfg "feature=\"result\"" --cfg "feature=\"std\"" --check-cfg cfg(docsrs,test) --check-cfg "cfg(feature, values(\"alloc\", \"default\", \"rc\", \"result\", \"std\", \"unstable\"))" -C metadata=8457034160234b64 -C extra-filename=-c5e44268c2d110ef --out-dir C:\Users\tirum\Downloads\clawd-desktop-pet\clawd-pet\src-tauri\target\debug\build\serde_core/c5e44268c2d110ef\out --cap-lints allow --force-warn=unused_crate_dependencies --check-cfg cfg(if_docsrs_then_no_serde_core) --check-cfg cfg(no_core_cstr) --check-cfg cfg(no_core_error) --check-cfg cfg(no_core_net) --check-cfg cfg(no_core_num_saturating) --check-cfg cfg(no_diagnostic_namespace) --check-cfg cfg(no_serde_derive) --check-cfg cfg(no_std_atomic) --check-cfg cfg(no_std_atomic64) --check-cfg cfg(no_target_has_atomic)` (exit code: 0xc0000409, STATUS_STACK_BUFFER_OVERRUN)
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:747:25
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 747 |                           assert!(MIN != $internal::MIN);
+     |                           ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:748:25
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 748 |                           assert!(-MIN <= MAX);
+     |                           ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:749:25
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 749 |                           assert!(-MAX >= MIN);
+     |                           ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:821:25
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 821 |                   const { assert!(MIN <= MAX); }
+     |                           ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:835:25
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 835 |                   const { assert!(MIN <= MAX); }
+     |                           ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:846:21
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 846 |                       assert!(MIN <= MAX);
+     |                       ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:847:21
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 847 |                       assert!(MIN != $internal::MIN);
+     |                       ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:848:21
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 848 |                       assert!(-MIN <= MAX);
+     |                       ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:905:25
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 905 |                   const { assert!(MIN <= MAX); }
+     |                           ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:914:25
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 914 |                   const { assert!(MIN <= MAX); }
+     |                           ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:941:29
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 941 |                       const { assert!(MIN <= MAX); }
+     |                               ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error: cannot find macro `assert` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:949:29
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 949 |                       const { assert!(MIN <= MAX); }
+     |                               ^^^^^^
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this macro
+     |
+  14 + use core::assert;
+     |
+
+error[E0425]: cannot find type `Option` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:352:51
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 352 |               pub const fn new(value: $internal) -> Option<Self> {
+     |                                                     ^^^^^^ not found in this scope
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this enum
+     |
+  14 + use core::option::Option;
+     |
+
+error[E0425]: cannot find value `None` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:355:21
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 355 |                       None
+     |                       ^^^^ not found in this scope
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this unit variant
+     |
+  14 + use core::option::Option::None;
+     |
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Some` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:358:21
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 358 |                       Some(unsafe { Self::new_unchecked(value) })
+     |                       ^^^^ not found in this scope
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this tuple variant
+     |
+  14 + use core::option::Option::Some;
+     |
+
+error[E0425]: cannot find type `Option` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:429:24
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 429 |               >(self) -> Option<$type<NEW_MIN, NEW_MAX>> {
+     |                          ^^^^^^ not found in this scope
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this enum
+     |
+  14 + use core::option::Option;
+     |
+
+error[E0425]: cannot find type `Result` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:489:61
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 489 |               pub fn from_str_radix(src: &str, radix: u32) -> Result<Self, ParseIntError> {
+     |                                                               ^^^^^^ not found in this scope
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing one of these items
+     |
+  14 + use crate::fmt::Result;
+     |
+  14 + use core::fmt::Result;
+     |
+  14 + use core::result::Result;
+     |
+
+error[E0531]: cannot find tuple struct or tuple variant `Ok` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:492:21
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 492 |                       Ok(value) if value > MAX => {
+     |                       ^^ not found in this scope
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this tuple variant
+     |
+  14 + use core::result::Result::Ok;
+     |
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Err` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:493:25
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 493 |                           Err(ParseIntError { kind: IntErrorKind::PosOverflow })
+     |                           ^^^ not found in this scope
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this tuple variant
+     |
+  14 + use core::result::Result::Err;
+     |
+
+error[E0531]: cannot find tuple struct or tuple variant `Ok` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:495:21
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 495 |                       Ok(value) if value < MIN => {
+     |                       ^^ not found in this scope
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this tuple variant
+     |
+  14 + use core::result::Result::Ok;
+     |
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Err` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:496:25
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 496 |                           Err(ParseIntError { kind: IntErrorKind::NegOverflow })
+     |                           ^^^ not found in this scope
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this tuple variant
+     |
+  14 + use core::result::Result::Err;
+     |
+
+error[E0531]: cannot find tuple struct or tuple variant `Ok` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:500:21
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 500 |                       Ok(value) => Ok(unsafe { Self::new_unchecked(value) }),
+     |                       ^^ not found in this scope
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this tuple variant
+     |
+  14 + use core::result::Result::Ok;
+     |
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Ok` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:500:34
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 500 |                       Ok(value) => Ok(unsafe { Self::new_unchecked(value) }),
+     |                                    ^^ not found in this scope
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this tuple variant
+     |
+  14 + use core::result::Result::Ok;
+     |
+
+error[E0531]: cannot find tuple struct or tuple variant `Err` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:501:21
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 501 |                       Err(e) => Err(ParseIntError { kind: e.kind().clone() }),
+     |                       ^^^ not found in this scope
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this tuple variant
+     |
+  14 + use core::result::Result::Err;
+     |
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Err` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:501:31
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 501 |                       Err(e) => Err(ParseIntError { kind: e.kind().clone() }),
+     |                                 ^^^ not found in this scope
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this tuple variant
+     |
+  14 + use core::result::Result::Err;
+     |
+
+error[E0425]: cannot find type `Option` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:509:63
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 509 |               pub const fn checked_add(self, rhs: $internal) -> Option<Self> {
+     |                                                                 ^^^^^^ not found in this scope
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this enum
+     |
+  14 + use core::option::Option;
+     |
+
+error[E0531]: cannot find tuple struct or tuple variant `Some` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:146:13
+     |
+ 143 | / macro_rules! const_try_opt {
+ 144 | |     ($e:expr) => {
+ 145 | |         match $e {
+ 146 | |             Some(value) => value,
+     | |             ^^^^ not found in this scope
+...    |
+ 149 | |     };
+ 150 | | }
+     | |_- this error originates in the macro `const_try_opt` which comes from the expansion of the macro `impl_ranged`
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this tuple variant
+     |
+  14 + use core::option::Option::Some;
+     |
+
+error[E0425]: cannot find type `Option` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:535:63
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 535 |               pub const fn checked_sub(self, rhs: $internal) -> Option<Self> {
+     |                                                                 ^^^^^^ not found in this scope
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this enum
+     |
+  14 + use core::option::Option;
+     |
+
+error[E0425]: cannot find type `Option` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:561:63
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 561 |               pub const fn checked_mul(self, rhs: $internal) -> Option<Self> {
+     |                                                                 ^^^^^^ not found in this scope
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this enum
+     |
+  14 + use core::option::Option;
+     |
+
+error[E0425]: cannot find type `Option` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:587:63
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 587 |               pub const fn checked_div(self, rhs: $internal) -> Option<Self> {
+     |                                                                 ^^^^^^ not found in this scope
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this enum
+     |
+  14 + use core::option::Option;
+     |
+
+error[E0425]: cannot find type `Option` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:615:70
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 615 |               pub const fn checked_div_euclid(self, rhs: $internal) -> Option<Self> {
+     |                                                                        ^^^^^^ not found in this scope
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this enum
+     |
+  14 + use core::option::Option;
+     |
+
+error[E0425]: cannot find type `Option` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:661:63
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 661 |               pub const fn checked_rem(self, rhs: $internal) -> Option<Self> {
+     |                                                                 ^^^^^^ not found in this scope
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this enum
+     |
+  14 + use core::option::Option;
+     |
+
+error[E0425]: cannot find type `Option` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:689:70
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 689 |               pub const fn checked_rem_euclid(self, rhs: $internal) -> Option<Self> {
+     |                                                                        ^^^^^^ not found in this scope
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this enum
+     |
+  14 + use core::option::Option;
+     |
+
+error[E0425]: cannot find type `Option` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:719:47
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 719 |               pub const fn checked_neg(self) -> Option<Self> {
+     |                                                 ^^^^^^ not found in this scope
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this enum
+     |
+  14 + use core::option::Option;
+     |
+
+error[E0425]: cannot find type `Option` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:763:57
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 763 |               pub const fn checked_shl(self, rhs: u32) -> Option<Self> {
+     |                                                           ^^^^^^ not found in this scope
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this enum
+     |
+  14 + use core::option::Option;
+     |
+
+error[E0425]: cannot find type `Option` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:791:57
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 791 |               pub const fn checked_shr(self, rhs: u32) -> Option<Self> {
+     |                                                           ^^^^^^ not found in this scope
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this enum
+     |
+  14 + use core::option::Option;
+     |
+
+error[E0425]: cannot find type `Option` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:859:57
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 859 |               pub const fn checked_pow(self, exp: u32) -> Option<Self> {
+     |                                                           ^^^^^^ not found in this scope
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this enum
+     |
+  14 + use core::option::Option;
+     |
+
+error[E0531]: cannot find tuple struct or tuple variant `Some` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1100:24
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1100 |                   if let Some(res) = self.checked_add(rhs) {
+     |                          ^^^^ not found in this scope
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this tuple variant
+     |
+  14 + use core::option::Option::Some;
+     |
+
+error[E0531]: cannot find tuple struct or tuple variant `Some` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1124:24
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1124 |                   if let Some(res) = self.checked_sub(rhs) {
+     |                          ^^^^ not found in this scope
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this tuple variant
+     |
+  14 + use core::option::Option::Some;
+     |
+
+error[E0425]: cannot find type `Option` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1154:39
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1154 |               pub const fn get(self) -> Option<$type<MIN, MAX>> {
+     |                                         ^^^^^^ not found in this scope
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this enum
+     |
+  14 + use core::option::Option;
+     |
+
+error[E0425]: cannot find value `None` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1157:21
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1157 |                       None
+     |                       ^^^^ not found in this scope
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider using the associated constant on `Self`
+     |
+1157 |                     Self::None
+     |                     ++++++
+help: consider importing this unit variant
+     |
+  14 + use core::option::Option::None;
+     |
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Some` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1160:21
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1160 |                       Some(unsafe { $type::new_unchecked(self.0) })
+     |                       ^^^^ not found in this scope
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider using the associated function on `Self`
+     |
+1160 |                     Self::Some(unsafe { $type::new_unchecked(self.0) })
+     |                     ++++++
+help: consider importing this tuple variant
+     |
+  14 + use core::option::Option::Some;
+     |
+
+error[E0425]: cannot find type `Option` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1196:49
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1196 |               pub const fn get_primitive(self) -> Option<$internal> {
+     |                                                   ^^^^^^ not found in this scope
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this enum
+     |
+  14 + use core::option::Option;
+     |
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Some` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1198:17
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1198 |                   Some(const_try_opt!(self.get()).get())
+     |                   ^^^^ not found in this scope
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider using the associated function on `Self`
+     |
+1198 |                 Self::Some(const_try_opt!(self.get()).get())
+     |                 ++++++
+help: consider importing this tuple variant
+     |
+  14 + use core::option::Option::Some;
+     |
+
+error[E0531]: cannot find tuple struct or tuple variant `Some` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:146:13
+     |
+ 143 | / macro_rules! const_try_opt {
+ 144 | |     ($e:expr) => {
+ 145 | |         match $e {
+ 146 | |             Some(value) => value,
+     | |             ^^^^ not found in this scope
+...    |
+ 149 | |     };
+ 150 | | }
+     | |_- this error originates in the macro `const_try_opt` which comes from the expansion of the macro `impl_ranged`
+...
+1147 |               pub const fn Some(value: $type<MIN, MAX>) -> Self {
+     |                            ---- an associated function by that name is available on `Self` here
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this tuple variant
+     |
+  14 + use core::option::Option::Some;
+     |
+
+error[E0425]: cannot find type `Option` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1211:62
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1211 |               pub const fn get_primitive_without_hint(self) -> Option<$internal> {
+     |                                                                ^^^^^^ not found in this scope
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this enum
+     |
+  14 + use core::option::Option;
+     |
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Some` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1213:17
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1213 |                   Some(const_try_opt!(self.get()).get_without_hint())
+     |                   ^^^^ not found in this scope
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider using the associated function on `Self`
+     |
+1213 |                 Self::Some(const_try_opt!(self.get()).get_without_hint())
+     |                 ++++++
+help: consider importing this tuple variant
+     |
+  14 + use core::option::Option::Some;
+     |
+
+error[E0405]: cannot find trait `Default` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1282:58
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1282 |           impl<const MIN: $internal, const MAX: $internal> Default for $optional_type<MIN, MAX> {
+     |                                                            ^^^^^^^ not found in this scope
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this trait
+     |
+  14 + use core::default::Default;
+     |
+
+error[E0405]: cannot find trait `AsRef` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1290:58
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1290 |           impl<const MIN: $internal, const MAX: $internal> AsRef<$internal> for $type<MIN, MAX> {
+     |                                                            ^^^^^ not found in this scope
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this trait
+     |
+  14 + use core::convert::AsRef;
+     |
+
+error[E0405]: cannot find trait `PartialEq` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1311:11
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1311 |           > PartialEq<$type<MIN_B, MAX_B>> for $type<MIN_A, MAX_A> {
+     |             ^^^^^^^^^ not found in this scope
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this trait
+     |
+  14 + use core::cmp::PartialEq;
+     |
+
+error[E0405]: cannot find trait `PartialEq` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1327:11
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1327 |           > PartialEq<$optional_type<MIN_B, MAX_B>> for $optional_type<MIN_A, MAX_A> {
+     |             ^^^^^^^^^ not found in this scope
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this trait
+     |
+  14 + use core::cmp::PartialEq;
+     |
+
+error[E0405]: cannot find trait `PartialOrd` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1343:11
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1343 |           > PartialOrd<$type<MIN_B, MAX_B>> for $type<MIN_A, MAX_A> {
+     |             ^^^^^^^^^^ not found in this scope
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this trait
+     |
+  14 + use core::cmp::PartialOrd;
+     |
+
+error[E0425]: cannot find type `Option` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1345:67
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1345 |               fn partial_cmp(&self, other: &$type<MIN_B, MAX_B>) -> Option<Ordering> {
+     |                                                                     ^^^^^^ not found in this scope
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this enum
+     |
+  14 + use core::option::Option;
+     |
+
+error[E0405]: cannot find trait `PartialOrd` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1359:11
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1359 |           > PartialOrd<$optional_type<MIN_B, MAX_B>> for $optional_type<MIN_A, MAX_A> {
+     |             ^^^^^^^^^^ not found in this scope
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this trait
+     |
+  14 + use core::cmp::PartialOrd;
+     |
+
+error[E0425]: cannot find type `Option` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1361:76
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1361 |               fn partial_cmp(&self, other: &$optional_type<MIN_B, MAX_B>) -> Option<Ordering> {
+     |                                                                              ^^^^^^ not found in this scope
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this enum
+     |
+  14 + use core::option::Option;
+     |
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Some` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1367:21
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1367 |                       Some(Ordering::Equal)
+     |                       ^^^^ not found in this scope
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this tuple variant
+     |
+  14 + use core::option::Option::Some;
+     |
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Some` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1369:21
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1369 |                       Some(Ordering::Less)
+     |                       ^^^^ not found in this scope
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this tuple variant
+     |
+  14 + use core::option::Option::Some;
+     |
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Some` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1371:21
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1371 |                       Some(Ordering::Greater)
+     |                       ^^^^ not found in this scope
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this tuple variant
+     |
+  14 + use core::option::Option::Some;
+     |
+
+error[E0405]: cannot find trait `Ord` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1381:11
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1381 |           > Ord for $optional_type<MIN, MAX> {
+     |             ^^^ not found in this scope
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this trait
+     |
+  14 + use core::cmp::Ord;
+     |
+
+error[E0405]: cannot find trait `From` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1446:18
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1446 |               impl From<NonZero<$internal>> for $type<1, { $internal::MAX }> {
+     |                    ^^^^ not found in this scope
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this trait
+     |
+  14 + use core::convert::From;
+     |
+
+error[E0405]: cannot find trait `From` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1453:18
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1453 |               impl From<$type<1, { $internal::MAX }>> for NonZero<$internal> {
+     |                    ^^^^ not found in this scope
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this trait
+     |
+  14 + use core::convert::From;
+     |
+
+error[E0405]: cannot find trait `From` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1461:58
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1461 |           impl<const MIN: $internal, const MAX: $internal> From<$type<MIN, MAX>> for $internal {
+     |                                                            ^^^^ not found in this scope
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this trait
+     |
+  14 + use core::convert::From;
+     |
+
+error[E0405]: cannot find trait `From` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1472:11
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1472 |           > From<$type<MIN, MAX>> for $optional_type<MIN, MAX> {
+     |             ^^^^ not found in this scope
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this trait
+     |
+  14 + use core::convert::From;
+     |
+
+error[E0405]: cannot find trait `From` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1483:11
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1483 |           > From<Option<$type<MIN, MAX>>> for $optional_type<MIN, MAX> {
+     |             ^^^^ not found in this scope
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this trait
+     |
+  14 + use core::convert::From;
+     |
+
+error[E0425]: cannot find type `Option` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1483:16
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1483 |           > From<Option<$type<MIN, MAX>>> for $optional_type<MIN, MAX> {
+     |                  ^^^^^^ not found in this scope
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this enum
+     |
+  14 + use core::option::Option;
+     |
+
+error[E0425]: cannot find type `Option` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1485:28
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1485 |               fn from(value: Option<$type<MIN, MAX>>) -> Self {
+     |                              ^^^^^^ not found in this scope
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this enum
+     |
+  14 + use core::option::Option;
+     |
+
+error[E0531]: cannot find tuple struct or tuple variant `Some` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1488:21
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1488 |                       Some(value) => Self::Some(value),
+     |                       ^^^^ not found in this scope
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this tuple variant
+     |
+  14 + use core::option::Option::Some;
+     |
+
+error[E0405]: cannot find trait `From` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1497:11
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1497 |           > From<$optional_type<MIN, MAX>> for Option<$type<MIN, MAX>> {
+     |             ^^^^ not found in this scope
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this trait
+     |
+  14 + use core::convert::From;
+     |
+
+error[E0425]: cannot find type `Option` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1497:46
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1497 |           > From<$optional_type<MIN, MAX>> for Option<$type<MIN, MAX>> {
+     |                                                ^^^^^^ not found in this scope
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this enum
+     |
+  14 + use core::option::Option;
+     |
+
+error[E0405]: cannot find trait `TryFrom` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1505:58
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1505 |           impl<const MIN: $internal, const MAX: $internal> TryFrom<$internal> for $type<MIN, MAX> {
+     |                                                            ^^^^^^^ not found in this scope
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+     = note: 'core::convert::TryFrom' is included in the prelude starting in Edition 2021
+help: consider importing this trait
+     |
+  14 + use core::convert::TryFrom;
+     |
+
+error[E0425]: cannot find type `Result` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1509:46
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1509 |               fn try_from(value: $internal) -> Result<Self, Self::Error> {
+     |                                                ^^^^^^ not found in this scope
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing one of these items
+     |
+  14 + use crate::fmt::Result;
+     |
+  14 + use core::fmt::Result;
+     |
+  14 + use core::result::Result;
+     |
+
+error[E0425]: cannot find type `Result` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1519:37
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1519 |               fn from_str(s: &str) -> Result<Self, Self::Err> {
+     |                                       ^^^^^^ not found in this scope
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing one of these items
+     |
+  14 + use crate::fmt::Result;
+     |
+  14 + use core::fmt::Result;
+     |
+  14 + use core::result::Result;
+     |
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Err` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1525:21
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1525 |                       Err(ParseIntError { kind: IntErrorKind::NegOverflow })
+     |                       ^^^ not found in this scope
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this tuple variant
+     |
+  14 + use core::result::Result::Err;
+     |
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Err` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1527:21
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1527 |                       Err(ParseIntError { kind: IntErrorKind::PosOverflow })
+     |                       ^^^ not found in this scope
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this tuple variant
+     |
+  14 + use core::result::Result::Err;
+     |
+
+error[E0425]: cannot find function, tuple struct or tuple variant `Ok` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1530:21
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1530 |                       Ok(unsafe { Self::new_unchecked(value) })
+     |                       ^^ not found in this scope
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this tuple variant
+     |
+  14 + use core::result::Result::Ok;
+     |
+
+error[E0405]: cannot find trait `From` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:1540:15
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+1540 |               > From<$from<MIN_SRC, MAX_SRC>> for $type<MIN_DST, MAX_DST>
+     |                 ^^^^ not found in this scope
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this trait
+     |
+  14 + use core::convert::From;
+     |
+
+error[E0425]: cannot find type `Option` in this scope
+    --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:820:47
+     |
+ 199 |   macro_rules! impl_ranged {
+...
+ 820 |               pub const fn checked_abs(self) -> Option<Self> {
+     |                                                 ^^^^^^ not found in this scope
+...
+1831 | / impl_ranged! {
+1832 | |     RangedU8 {
+1833 | |         mod_name: ranged_u8
+1834 | |         alias: ru8
+...    |
+2098 | | }
+     | |_- in this macro invocation
+     |
+help: consider importing this enum
+     |
+  14 + use core::option::Option;
+     |
+
+error[E0277]: `TryFromIntError` doesn't implement `Debug`
+  --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:87:16
+   |
+87 | impl Error for TryFromIntError {}
+   |                ^^^^^^^^^^^^^^^ the trait `Debug` is not implemented for `TryFromIntError`
+   |
+note: required by a bound in `core::error::Error`
+  --> /rustc/0ef1bc386059596dada8fb65b50425aab2ea637a/library/core\src\error.rs:59:0
+help: consider annotating `TryFromIntError` with `#[derive(Debug)]`
+   |
+79 + #[derive(Debug)]
+80 | pub struct TryFromIntError;
+   |
+
+error[E0277]: `ParseIntError` doesn't implement `Debug`
+   --> C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\deranged-0.5.9\src\lib.rs:140:16
+    |
+140 | impl Error for ParseIntError {}
+    |                ^^^^^^^^^^^^^ the trait `Debug` is not implemented for `ParseIntError`
+    |
+note: required by a bound in `core::error::Error`
+   --> /rustc/0ef1bc386059596dada8fb65b50425aab2ea637a/library/core\src\error.rs:59:0
+help: consider annotating `ParseIntError` with `#[derive(Debug)]`
+    |
+110 + #[derive(Debug)]
+111 | pub struct ParseIntError {
+    |
+
+Some errors have detailed explanations: E0277, E0405, E0425, E0531.
+For more information about an error, try `rustc --explain E0277`.
+error: could not compile `deranged` (lib) due to 360 previous errors

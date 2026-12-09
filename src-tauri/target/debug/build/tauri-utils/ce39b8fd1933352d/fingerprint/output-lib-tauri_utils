@@ -1,0 +1,3 @@
+{"$message_type":"unused_extern","lint_level":"force-warn","unused_extern_names":["log"]}
+rustc-LLVM ERROR: out of memory
+Allocation failed

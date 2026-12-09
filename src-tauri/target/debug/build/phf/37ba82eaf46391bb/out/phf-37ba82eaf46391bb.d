@@ -1,0 +1,11 @@
+E:\thư mục quý giá\clawd-desktop-pet\clawd-pet\src-tauri\target\debug\build\phf/37ba82eaf46391bb\out\phf-37ba82eaf46391bb.d: C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\phf-0.14.0\src\lib.rs C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\phf-0.14.0\src\map.rs C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\phf-0.14.0\src\ordered_map.rs C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\phf-0.14.0\src\ordered_set.rs C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\phf-0.14.0\src\set.rs
+
+E:\thư mục quý giá\clawd-desktop-pet\clawd-pet\src-tauri\target\debug\build\phf/37ba82eaf46391bb\out\libphf-37ba82eaf46391bb.rlib: C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\phf-0.14.0\src\lib.rs C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\phf-0.14.0\src\map.rs C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\phf-0.14.0\src\ordered_map.rs C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\phf-0.14.0\src\ordered_set.rs C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\phf-0.14.0\src\set.rs
+
+E:\thư mục quý giá\clawd-desktop-pet\clawd-pet\src-tauri\target\debug\build\phf/37ba82eaf46391bb\out\libphf-37ba82eaf46391bb.rmeta: C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\phf-0.14.0\src\lib.rs C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\phf-0.14.0\src\map.rs C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\phf-0.14.0\src\ordered_map.rs C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\phf-0.14.0\src\ordered_set.rs C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\phf-0.14.0\src\set.rs
+
+C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\phf-0.14.0\src\lib.rs:
+C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\phf-0.14.0\src\map.rs:
+C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\phf-0.14.0\src\ordered_map.rs:
+C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\phf-0.14.0\src\ordered_set.rs:
+C:\Users\tirum\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\phf-0.14.0\src\set.rs:

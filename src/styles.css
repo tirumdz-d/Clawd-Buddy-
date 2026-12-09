@@ -1,0 +1,552 @@
+* {
+  box-sizing: border-box;
+  user-select: none;
+  image-rendering: pixelated;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: transparent;
+  font-family: "Consolas", "Courier New", monospace;
+}
+
+#clawd-canvas {
+  display: block;
+  width: 100vw;
+  height: 100vh;
+  background: transparent;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.pixel-menu {
+  position: fixed;
+  z-index: 9999;
+  width: 215px;
+  background: #FFF8F2;
+  border: 3px solid #2A211C;
+  box-shadow: 4px 4px 0 #2A211C;
+  padding: 4px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.pixel-menu-item {
+  text-align: left;
+  background: #FFF8F2;
+  border: 2px solid transparent;
+  color: #2A211C;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 5px 8px;
+  cursor: pointer;
+}
+
+.pixel-menu-item:hover {
+  background: #D97657;
+  color: #FFFFFF;
+  border-color: #2A211C;
+}
+
+.pixel-panel {
+  position: fixed;
+  top: 72px;
+  right: 32px;
+  z-index: 9998;
+  width: 310px;
+  background: #FFF8F2;
+  color: #2A211C;
+  border: 3px solid #2A211C;
+  box-shadow: 5px 5px 0 #2A211C;
+}
+
+.settings-panel {
+  width: 350px;
+  left: 32px;
+  right: auto;
+}
+
+.cmd-panel {
+  width: 390px;
+  bottom: 24px;
+  top: auto;
+  right: 24px;
+  background: #1B1817;
+  color: #F6EFE9;
+  border: 3px solid #D97657;
+  box-shadow: 5px 5px 0 #110E0D;
+}
+
+.cmd-header {
+  background: #D97657;
+  color: #FFFFFF;
+  border-bottom: 3px solid #110E0D;
+}
+
+.cmd-hdr-btns {
+  display: flex;
+  gap: 4px;
+}
+
+.cmd-api-box {
+  padding: 8px;
+  background: #25211F;
+  border-bottom: 2px solid #443934;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.cmd-presets {
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+
+.cmd-inp {
+  background: #141211 !important;
+  color: #F6EFE9 !important;
+  border-color: #5C4B43 !important;
+}
+
+.cmd-output {
+  height: 215px;
+  overflow-y: auto;
+  padding: 8px 10px;
+  font-size: 12px;
+  line-height: 1.45;
+  user-select: text;
+}
+
+.cmd-line {
+  margin-bottom: 6px;
+  word-break: break-word;
+  user-select: text;
+}
+
+.cmd-sys { color: #9C8E86; }
+.cmd-user { color: #FFD646; }
+.cmd-clawd { color: #F7D4C5; }
+.cmd-err { color: #FF6B6B; }
+
+.cmd-quick-bar {
+  display: flex;
+  gap: 5px;
+  padding: 5px 8px;
+  background: #241F1D;
+  border-top: 2px solid #3C322E;
+}
+
+.cmd-form {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 8px;
+  background: #141211;
+  border-top: 2px solid #D97657;
+}
+
+.cmd-prompt {
+  color: #D97657;
+  font-weight: bold;
+}
+
+.cmd-text {
+  flex: 1;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #FFF8F2;
+  font-family: inherit;
+  font-size: 12px;
+  user-select: text;
+}
+
+.draw-toolbar {
+  position: fixed;
+  top: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 10px;
+  background: #1B1817;
+  color: #FFF8F2;
+  border: 3px solid #D97657;
+  box-shadow: 4px 4px 0 #110E0D;
+}
+
+.dt-title {
+  font-size: 12px;
+  font-weight: bold;
+  color: #D97657;
+  margin-right: 4px;
+}
+
+.dt-sep {
+  width: 2px;
+  height: 18px;
+  background: #4A3E39;
+}
+
+.color-dot {
+  width: 18px;
+  height: 18px;
+  border: 2px solid #FFF8F2;
+  cursor: pointer;
+  padding: 0;
+}
+
+.color-dot.selected {
+  outline: 2px solid #FFD646;
+  transform: scale(1.15);
+}
+
+.panel-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #D97657;
+  color: #FFFFFF;
+  font-weight: bold;
+  font-size: 13px;
+  padding: 6px 10px;
+  border-bottom: 3px solid #2A211C;
+}
+
+.panel-tabs {
+  display: flex;
+  gap: 4px;
+  padding: 6px;
+  background: #F3E5DA;
+  border-bottom: 2px solid #2A211C;
+}
+
+.panel-body {
+  padding: 10px;
+  font-size: 12px;
+}
+
+.scroll-body {
+  max-height: 460px;
+  overflow-y: auto;
+}
+
+.pixel-btn {
+  background: #F3E5DA;
+  color: #2A211C;
+  border: 2px solid #2A211C;
+  box-shadow: 2px 2px 0 #2A211C;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 4px 8px;
+  cursor: pointer;
+}
+
+.pixel-btn:hover, .pixel-btn.active {
+  background: #D97657;
+  color: #FFFFFF;
+}
+
+.pixel-btn.sm {
+  font-size: 11px;
+  padding: 3px 6px;
+}
+
+.pixel-input {
+  width: 100%;
+  background: #FFFFFF;
+  color: #2A211C;
+  border: 2px solid #2A211C;
+  font-family: inherit;
+  font-size: 12px;
+  padding: 4px 6px;
+  user-select: text;
+}
+
+.set-sec {
+  margin-top: 10px;
+  margin-bottom: 4px;
+  font-weight: bold;
+  color: #B85C3F;
+  border-bottom: 2px solid #E5D4C7;
+  padding-bottom: 2px;
+}
+
+.set-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 5px 0;
+  gap: 8px;
+}
+
+.set-row select.pixel-input {
+  width: 120px;
+}
+
+.row {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  margin-top: 8px;
+}
+
+.big-readout {
+  font-size: 26px;
+  font-weight: bold;
+  text-align: center;
+  padding: 8px 0;
+}
+
+.sub-label {
+  text-align: center;
+  color: #5E4B41;
+}
+
+.pixel-hr {
+  border: none;
+  border-top: 2px solid #E5D4C7;
+  margin: 10px 0;
+}
+
+.file-row {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-bottom: 6px;
+}
+
+.file-row span {
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+
+.chess-panel {
+  width: 330px;
+  top: 44px;
+  right: 16px;
+  left: auto;
+  background: #FFF8F2;
+}
+
+.chess-note {
+  font-size: 11px;
+  color: #6E584D;
+  background: #F3E5DA;
+  border: 2px solid #D8C2B2;
+  padding: 5px 6px;
+  margin-bottom: 8px;
+}
+
+.chess-status {
+  margin-top: 8px;
+  padding: 6px;
+  background: #1B1817;
+  color: #F6EFE9;
+  border: 2px solid #2A211C;
+  font-size: 11px;
+  line-height: 1.4;
+}
+
+.chess-lines {
+  margin-top: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.chess-line {
+  background: #F9EFE7;
+  border: 2px solid #2A211C;
+  padding: 5px 7px;
+  font-size: 12px;
+}
+
+.chess-rank {
+  display: inline-block;
+  background: #D97657;
+  color: #FFFFFF;
+  font-weight: bold;
+  padding: 0 5px;
+  margin-right: 4px;
+}
+
+.chess-score {
+  color: #15803D;
+  font-weight: bold;
+  margin-left: 6px;
+}
+
+.chess-tag {
+  float: right;
+  font-size: 10px;
+  background: #2A211C;
+  color: #FFD646;
+  padding: 1px 5px;
+}
+
+.chess-pv {
+  margin-top: 3px;
+  font-size: 11px;
+  color: #5E4B41;
+  word-break: break-all;
+}
+
+.chess-ai-box {
+  margin-top: 8px;
+  padding: 8px;
+  background: #1B1817;
+  color: #F7D4C5;
+  border: 2px solid #D97657;
+  font-size: 12px;
+  line-height: 1.45;
+  user-select: text;
+}
+
+
+.panel-dragging {
+  opacity: 0.92;
+  outline: 2px dashed #FFD646;
+}
+
+.panel-collapsed {
+  width: 240px !important;
+  height: auto !important;
+}
+
+.chess-top-grid {
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+}
+
+.chess-mini-side {
+  flex: 1;
+  min-width: 0;
+}
+
+.mini-board {
+  width: 112px;
+  height: 112px;
+  flex-shrink: 0;
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  grid-template-rows: repeat(8, 1fr);
+  border: 2px solid #2A211C;
+  box-shadow: 2px 2px 0 #2A211C;
+}
+
+.mb-cell {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  line-height: 1;
+}
+
+.mb-l { background: #EEEED2; }
+.mb-d { background: #769656; }
+.mb-w { color: #FFFFFF; text-shadow: 0 0 2px #000000; }
+.mb-b { color: #111111; }
+
+
+/* Claude Code CLI aesthetics (v1.4) */
+.cmd-panel {
+  width: 440px;
+}
+
+.cmd-output {
+  height: 265px;
+}
+
+.cc-banner {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  padding: 8px;
+  margin-bottom: 8px;
+  background: #201C1A;
+  border: 2px solid #D97657;
+}
+
+.cc-logo {
+  color: #D97657;
+  font-size: 11px;
+  line-height: 1.05;
+  white-space: pre;
+  font-weight: bold;
+}
+
+.cc-meta {
+  font-size: 11px;
+  line-height: 1.38;
+  color: #FFF8F2;
+  min-width: 0;
+}
+
+.cc-ver {
+  color: #D97657;
+  font-weight: bold;
+}
+
+.cc-dim {
+  color: #A69890;
+  word-break: break-all;
+}
+
+.cc-dim code {
+  color: #FFD646;
+}
+
+.cc-tool {
+  color: #8BE9FD;
+  margin: 4px 0 7px 0;
+}
+
+.cc-dot {
+  color: #D97657;
+}
+
+.cc-tool-detail {
+  margin: 4px 0 0 12px;
+  padding: 5px 7px;
+  background: #12100F;
+  border-left: 3px solid #D97657;
+  color: #D8CFC8;
+  font-size: 11px;
+  line-height: 1.35;
+  max-height: 140px;
+  overflow: auto;
+  white-space: pre-wrap;
+  word-break: break-word;
+  user-select: text;
+}
+
+.cc-perm-box {
+  padding: 8px;
+  background: #2B1F1A;
+  border-top: 2px solid #FFD646;
+  border-bottom: 2px solid #FFD646;
+  font-size: 11px;
+  color: #FFF5EE;
+}
+
+.cc-perm-title {
+  color: #FFD646;
+  margin-bottom: 4px;
+}

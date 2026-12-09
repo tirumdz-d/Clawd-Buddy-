@@ -1,0 +1,61 @@
+{"$message_type":"unused_extern","lint_level":"force-warn","unused_extern_names":["windows_collections","windows_future","windows_numerics"]}
+memory allocation of 3670016 bytes failed
+stack backtrace:
+   0:     0x7ffec633aa89 - std::backtrace_rs::backtrace::win64::trace
+                               at /rustc/20ddd01716a87c0fcf06ae4752d85a4abc15bcdf/library/std\src\..\..\backtrace\src\backtrace\win64.rs:85
+   1:     0x7ffec633aa89 - std::backtrace_rs::backtrace::trace_unsynchronized
+                               at /rustc/20ddd01716a87c0fcf06ae4752d85a4abc15bcdf/library/std\src\..\..\backtrace\src\backtrace\mod.rs:66
+   2:     0x7ffec633aa89 - std::sys::backtrace::_print_fmt
+                               at /rustc/20ddd01716a87c0fcf06ae4752d85a4abc15bcdf/library/std\src\sys\backtrace.rs:74
+   3:     0x7ffec633aa89 - std::sys::backtrace::impl$0::print::impl$0::fmt
+                               at /rustc/20ddd01716a87c0fcf06ae4752d85a4abc15bcdf/library/std\src\sys\backtrace.rs:44
+   4:     0x7ffec636435e - core::fmt::write
+                               at /rustc/20ddd01716a87c0fcf06ae4752d85a4abc15bcdf/library/core\src\fmt\mod.rs:0
+   5:     0x7ffec634af34 - core::io::write::default_write_fmt
+                               at /rustc/20ddd01716a87c0fcf06ae4752d85a4abc15bcdf/library/core\src\io\write.rs:402
+   6:     0x7ffec634af34 - core::io::write::Write::write_fmt<std::sys::stdio::windows::Stderr>
+                               at /rustc/20ddd01716a87c0fcf06ae4752d85a4abc15bcdf/library/core\src\io\write.rs:335
+   7:     0x7ffec632b9c2 - std::sys::backtrace::BacktraceLock::print
+                               at /rustc/20ddd01716a87c0fcf06ae4752d85a4abc15bcdf/library/std\src\sys\backtrace.rs:47
+   8:     0x7ffec632b9c2 - std::alloc::default_alloc_error_hook
+                               at /rustc/20ddd01716a87c0fcf06ae4752d85a4abc15bcdf/library/std\src\alloc.rs:417
+   9:     0x7ffec630ef7c - std::alloc::rust_oom::closure$0
+                               at /rustc/20ddd01716a87c0fcf06ae4752d85a4abc15bcdf/library/std\src\alloc.rs:448
+  10:     0x7ffec630b50f - std::sys::backtrace::__rust_end_short_backtrace<std::alloc::rust_oom::closure_env$0,never$>
+                               at /rustc/20ddd01716a87c0fcf06ae4752d85a4abc15bcdf/library/std\src\sys\backtrace.rs:182
+  11:     0x7ffec632ba6b - std::alloc::rust_oom
+                               at /rustc/20ddd01716a87c0fcf06ae4752d85a4abc15bcdf/library/std\src\alloc.rs:444
+  12:     0x7ffec630fd18 - std::alloc::_::__rust_alloc_error_handler
+                               at /rustc/20ddd01716a87c0fcf06ae4752d85a4abc15bcdf/library/std\src\alloc.rs:443
+  13:     0x7ffeca6805f8 - alloc::alloc::handle_alloc_error::rt_error
+                               at /rustc/20ddd01716a87c0fcf06ae4752d85a4abc15bcdf/library/alloc\src\alloc.rs:678
+  14:     0x7ffeca6805f8 - alloc::alloc::handle_alloc_error
+                               at /rustc/20ddd01716a87c0fcf06ae4752d85a4abc15bcdf/library/alloc\src\alloc.rs:684
+  15:     0x7ffec97bdd96 - <rustc_data_structures[e66d8b16d6d27018]::vec_cache::SlotIndex>::initialize_bucket::<rustc_middle[67b8dcea729b20ae]::query::erase::ErasedData<[u8; 24usize]>>
+  16:     0x7ffec732abaa - RINvMs6_NtCsgH1AxAXuWgl_9hashbrown3rawINtB6_8RawTableTNtCs5v2s5QUtsPX_12rustc_hir_id11ItemLocalIdINtNtCs5tl1yFn7Ubu_4core6result6ResultTNtNtCs16xQV3CKNgQ_9rustc_hir3def7DefKindNtNtCsgVSABoCGlo8_10rustc_span6def_id5DefIdENtB2S_15ErrorGuaranteedEEE14reserve_
+  17:     0x7ffec743a7a6 - rustc_query_impl[6293657ddc2cb6fd]::query_system
+  18:     0x7ffec64de54e - rustc_ty_utils[840f1d2fdbfe35b5]::ty::param_env
+  19:     0x7ffec744c8db - rustc_query_impl[6293657ddc2cb6fd]::query_system
+  20:     0x7ffec734efcb - RINvMs6_NtCsgH1AxAXuWgl_9hashbrown3rawINtB6_8RawTableTNtCs5v2s5QUtsPX_12rustc_hir_id11ItemLocalIdINtNtCs5tl1yFn7Ubu_4core6result6ResultTNtNtCs16xQV3CKNgQ_9rustc_hir3def7DefKindNtNtCsgVSABoCGlo8_10rustc_span6def_id5DefIdENtB2S_15ErrorGuaranteedEEE14reserve_
+  21:     0x7ffec744c92f - rustc_query_impl[6293657ddc2cb6fd]::query_system
+  22:     0x7ffec64dd3d3 - rustc_ty_utils[840f1d2fdbfe35b5]::ty::param_env_normalized_for_post_analysis
+  23:     0x7ffec74481eb - rustc_query_impl[6293657ddc2cb6fd]::query_system
+  24:     0x7ffec734efcb - RINvMs6_NtCsgH1AxAXuWgl_9hashbrown3rawINtB6_8RawTableTNtCs5v2s5QUtsPX_12rustc_hir_id11ItemLocalIdINtNtCs5tl1yFn7Ubu_4core6result6ResultTNtNtCs16xQV3CKNgQ_9rustc_hir3def7DefKindNtNtCsgVSABoCGlo8_10rustc_span6def_id5DefIdENtB2S_15ErrorGuaranteedEEE14reserve_
+  25:     0x7ffec744823f - rustc_query_impl[6293657ddc2cb6fd]::query_system
+  26:     0x7ffec691d732 - <hashbrown[c271e4e83fe62c5f]::raw::RawTable<(u128, ())>>::reserve_rehash::<hashbrown[c271e4e83fe62c5f]::map::make_hasher<u128, (), rustc_hash[7fdbf53891bc24e2]::FxBuildHasher>::{closure#0}>
+  27:     0x7ffec6975435 - rustc_mir_transform[ca7c7fcbcf36de]::mir_for_ctfe
+  28:     0x7ffec7435e80 - rustc_query_impl[6293657ddc2cb6fd]::query_system
+  29:     0x7ffec734efcb - RINvMs6_NtCsgH1AxAXuWgl_9hashbrown3rawINtB6_8RawTableTNtCs5v2s5QUtsPX_12rustc_hir_id11ItemLocalIdINtNtCs5tl1yFn7Ubu_4core6result6ResultTNtNtCs16xQV3CKNgQ_9rustc_hir3def7DefKindNtNtCsgVSABoCGlo8_10rustc_span6def_id5DefIdENtB2S_15ErrorGuaranteedEEE14reserve_
+  30:     0x7ffec7435ee6 - rustc_query_impl[6293657ddc2cb6fd]::query_system
+  31:     0x7ffec787389d - <rustc_metadata[c7ee2003c4e6954d]::creader::CStore>::from_tcx
+  32:     0x7ffec6004df0 - RINvNtNtNtCs5tl1yFn7Ubu_4core5slice4sort6stable14driftsort_mainTNtNtCsdCmtnIuDvzZ_9rustc_abi6layout10VariantIdxNtNtCs8U6QrafjNp2_12rustc_middle2ty10VariantDefENCINvMNtCsgnJKlIo1UCU_5alloc5sliceSBZ_11sort_by_keyB10_NCNvMsr_NtNtCshadREBx0vVh_14rustc_metadata
+  33:     0x7ffec601f660 - rustc_metadata[c7ee2003c4e6954d]::rmeta::encoder::encode_metadata
+  34:     0x7ffec601afa2 - rustc_metadata[c7ee2003c4e6954d]::fs::encode_and_write_metadata
+  35:     0x7ffec2aedb30 - <rustc_interface[2cbe630c1d04a7a4]::queries::Linker>::codegen_and_build_linker
+  36:     0x7ffec2abe7cd - std[2a3ab397353f351]::sys::backtrace::__rust_begin_short_backtrace::<std[2a3ab397353f351]::thread::lifecycle::spawn_unchecked<ctrlc[2014cb6b6cb06430]::set_handler_inner<rustc_driver_impl[2f9c40731ec58e6f]::install_ctrlc_handler::{closure#0}>::{closure#0}, !>::{closure#1}::{closure#0}::{closure#0}, ()>
+  37:     0x7ffec2ab88f5 - RINvNtNtCse32JJ5O6R1_3std3sys9backtrace28___rust_begin_short_backtraceNCNCINvNtCs3QawauLrUZA_15rustc_interface4util26run_in_thread_with_globalsNCINvB1d_31run_in_thread_pool_with_globalsNCINvNtB1f_9interface12run_compileruNCNvCs45qAnYXH1wh_17rustc_driver_im
+  38:     0x7ffec2ac3c47 - std[2a3ab397353f351]::sys::backtrace::__rust_begin_short_backtrace::<std[2a3ab397353f351]::thread::lifecycle::spawn_unchecked<ctrlc[2014cb6b6cb06430]::set_handler_inner<rustc_driver_impl[2f9c40731ec58e6f]::install_ctrlc_handler::{closure#0}>::{closure#0}, !>::{closure#1}::{closure#0}::{closure#0}, ()>
+  39:     0x7ffec6337867 - std::sys::thread::windows::impl$0::new::thread_start
+                               at /rustc/20ddd01716a87c0fcf06ae4752d85a4abc15bcdf/library/std\src\sys\thread\windows.rs:58
+  40:     0x7fffef5ddda7 - BaseThreadInitThunk
+  41:     0x7ffff0539c5c - RtlUserThreadStart
